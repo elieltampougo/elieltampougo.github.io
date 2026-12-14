@@ -1,0 +1,23 @@
+{
+  "name": "Eliel Tampougo · Designer graphique au Burkina Faso",
+  "short_name": "Eliel Tampougo",
+  "description": "Affiches publicitaires, campagnes pour les réseaux sociaux et vidéos pub pour les commerces et les marques du Burkina Faso.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0C",
+  "theme_color": "#0B0B0C",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

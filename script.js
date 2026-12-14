@@ -40,7 +40,7 @@
     s.className = 'phone__slide';
     s.style.top = `${i * 100}%`;
     const lz = i > 1 ? 'loading="lazy"' : '';
-    s.innerHTML = `<img class="bg" src="${it.src}" alt="" ${lz}><img class="fg" src="${it.src}" alt="${it.text}" ${lz}>`;
+    s.innerHTML = `<img class="bg" src="${it.src}" alt="" aria-hidden="true" width="860" height="1075" ${lz}><img class="fg" src="${it.src}" alt="${it.text} (${it.tag})" width="860" height="1075" ${lz}>`;
     track.appendChild(s);
     dots.appendChild(document.createElement('i'));
   });
@@ -65,11 +65,30 @@
   const gtrack = $('#gallery-track'), legend = $('#gallery-legend');
   // Bande : une sélection courte. Visionneuse : les 38.
   const PICK = { marques: [1, 2, 3, 4, 6], concepts: [2, 4, 5, 9, 11], sport: [2], sensibilisation: [2, 5, 6], conseils: [1] };
+  const ALT_DESC = {
+    'marques_01': 'Affiche publicitaire boisson rafraîchissante « Fraîche comme il faut » (proposition)',
+    'marques_02': 'Affiche publicitaire lait de karité au collagène (proposition)',
+    'marques_03': 'Affiche publicitaire pneus moto et vélo « Taillés pour nos routes » (proposition)',
+    'marques_04': 'Affiche publicitaire coton du Burkina Faso « Doux, blanc, burkinabè » (proposition)',
+    'marques_06': 'Affiche publicitaire économie d’énergie « Éteignez, économisez » (proposition)',
+    'concepts_02': 'Concept Nafa (marque imaginée) : beurre de karité « Le secret, c’est ça »',
+    'concepts_04': 'Concept Nafa (marque imaginée) : coffret karité « Pour tous tes jours J »',
+    'concepts_05': 'Concept Luma Optique (marque imaginée) : « Voyez la vie en grand »',
+    'concepts_09': 'Concept Faso Tourisme (marque imaginée) : « Vivez le Faso »',
+    'concepts_11': 'Concept Faso Tourisme (marque imaginée) : « Face à face avec la nature »',
+    'sport_02': 'Affiche jour de match pensée comme une partie d’échecs (création perso)',
+    'sensibilisation_02': 'Affiche prévention routière pendant les fêtes « La rue est leur terrain de jeu »',
+    'sensibilisation_05': 'Affiche sensibilisation don de sang « Elle l’a dessiné quand même »',
+    'sensibilisation_06': 'Affiche sensibilisation don de sang « Le jour où un inconnu l’a sauvé »',
+    'conseils_01': 'Visuel « Votre communication du mois, réglée » (création perso)',
+  };
   const ALL = [];
   CATS.forEach(cat => {
     for (let i = 1; i <= N[cat.key]; i++) {
-      const src = `images/${cat.key}/${cat.key}_${String(i).padStart(2, '0')}.jpg`;
-      ALL.push({ src, alt: `${cat.name} · visuel ${i}${cat.key === 'marques' ? ' (proposition)' : ''}`, cat: cat.key, i });
+      const id = `${cat.key}_${String(i).padStart(2, '0')}`;
+      const src = `images/${cat.key}/${id}.jpg`;
+      const alt = ALT_DESC[id] || `${cat.name} · visuel ${i} (${cat.badge.toLowerCase()}) par Eliel Tampougo`;
+      ALL.push({ src, alt, cat: cat.key, i });
     }
   });
   CATS.forEach(cat => {
@@ -85,7 +104,7 @@
       const b = document.createElement('button');
       b.className = 'gitem'; b.type = 'button'; b.dataset.cat = cat.key; b.dataset.idx = idx;
       b.setAttribute('aria-label', `Agrandir : ${it.alt}`);
-      b.innerHTML = `<img src="${it.src}" alt="${it.alt}" loading="lazy"><span class="gitem__badge">${cat.badge}</span>`;
+      b.innerHTML = `<img src="${it.src}" alt="${it.alt}" width="860" height="1075" loading="lazy"><span class="gitem__badge">${cat.badge}</span>`;
       gtrack.appendChild(b);
     });
   });
@@ -331,6 +350,7 @@
   }
 
   addEventListener('load', () => ScrollTrigger.refresh());
+  $$('.faq__item').forEach(d => d.addEventListener('toggle', () => ScrollTrigger.refresh()));
 
   function feedStatic() {
     // Sans animation : le fil devient une simple liste défilante dans le téléphone

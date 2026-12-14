@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://elieltampougo.github.io/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/og.jpg</image:loc>
+      <image:title>Eliel Tampougo, designer graphique au Burkina Faso</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/eliel_web.jpg</image:loc>
+      <image:title>Portrait d’Eliel Tampougo, designer graphique</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/eliel_cut.webp</image:loc>
+      <image:title>Eliel Tampougo, designer graphique au Burkina Faso</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/marques/marques_01.jpg</image:loc>
+      <image:title>Proposition d’affiche publicitaire pour une boisson rafraîchissante</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/marques/marques_02.jpg</image:loc>
+      <image:title>Proposition de visuel publicitaire pour un lait de karité au collagène</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/marques/marques_03.jpg</image:loc>
+      <image:title>Proposition d’affiche publicitaire pour des pneus moto et vélo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/marques/marques_04.jpg</image:loc>
+      <image:title>Proposition d’affiche publicitaire mettant en valeur le coton du Burkina Faso</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/marques/marques_06.jpg</image:loc>
+      <image:title>Proposition d’affiche de sensibilisation à l’économie d’énergie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/concepts/concepts_02.jpg</image:loc>
+      <image:title>Concept Nafa (marque imaginée) : beurre de karité</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/concepts/concepts_04.jpg</image:loc>
+      <image:title>Concept Nafa (marque imaginée) : coffret karité</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/concepts/concepts_05.jpg</image:loc>
+      <image:title>Concept Luma Optique (marque imaginée) : campagne visuelle</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/concepts/concepts_09.jpg</image:loc>
+      <image:title>Concept Faso Tourisme (marque imaginée) : affiche de voyage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/concepts/concepts_11.jpg</image:loc>
+      <image:title>Concept Faso Tourisme (marque imaginée) : affiche nature</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/sport/sport_02.jpg</image:loc>
+      <image:title>Affiche jour de match pensée comme une partie d’échecs (création personnelle)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/sensibilisation/sensibilisation_05.jpg</image:loc>
+      <image:title>Affiche de sensibilisation au don de sang</image:title>
+    </image:image>
+  </url>
+</urlset>
