@@ -149,6 +149,7 @@
   /* Défilement doux */
   lenis = new Lenis({ duration: 1.15, smoothWheel: true, touchMultiplier: 1.4 });
   lenis.on('scroll', ScrollTrigger.update);
+  window.__lenis = lenis;
   gsap.ticker.add(t => lenis.raf(t * 1000));
   gsap.ticker.lagSmoothing(0);
   $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
