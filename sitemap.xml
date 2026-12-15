@@ -67,4 +67,22 @@
       <image:title>Affiche de sensibilisation au don de sang</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://elieltampougo.github.io/institutions/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/institutions/route_affiche.jpg</image:loc>
+      <image:title>Proposition de campagne sécurité routière : casque géant sur un rond-point</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/institutions/tourisme_affiche.jpg</image:loc>
+      <image:title>Proposition de campagne tourisme intérieur : selfie avec un éléphant à Nazinga</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/institutions/sante_affiche.jpg</image:loc>
+      <image:title>Proposition de campagne contre le paludisme : l'ombre géante d'un moustique</image:title>
+    </image:image>
+  </url>
 </urlset>
