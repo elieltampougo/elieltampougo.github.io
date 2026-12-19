@@ -85,4 +85,18 @@
       <image:title>Proposition de campagne contre le paludisme : l'ombre géante d'un moustique</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://elieltampougo.github.io/souverainete/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/souverainete/maillots20.jpg</image:loc>
+      <image:title>20 maillots concept pour la Ligue de la Souveraineté (projet personnel, non officiel)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/souverainete/trophee.jpg</image:loc>
+      <image:title>Trophée concept aux 20 lames d'or (projet personnel, non officiel)</image:title>
+    </image:image>
+  </url>
 </urlset>
