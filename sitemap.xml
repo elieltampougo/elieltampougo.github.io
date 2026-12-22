@@ -99,4 +99,18 @@
       <image:title>Trophée concept aux 20 lames d'or (projet personnel, non officiel)</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://elieltampougo.github.io/bangrweogo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/bangrweogo/portail.jpg</image:loc>
+      <image:title>Portail concept du parc Bãngr-Wéoogo (projet personnel, non officiel)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elieltampougo.github.io/images/bangrweogo/pictos.jpg</image:loc>
+      <image:title>Pictogrammes concept du parc Bãngr-Wéoogo (projet personnel, non officiel)</image:title>
+    </image:image>
+  </url>
 </urlset>
